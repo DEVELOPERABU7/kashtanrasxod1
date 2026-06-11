@@ -1,0 +1,12 @@
+{
+  "name": "Kashtan Kunlik Rasxod",
+  "short_name": "Kashtan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/kashtan-logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
